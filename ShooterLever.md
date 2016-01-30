@@ -1,0 +1,2 @@
+This subsystem will control the motor on the ball firing mechanism that either holds the ball in the shooter when we are not firing, or pushes the ball into the shooter wheels when we are firing. 
+Blah, Blah, blah, i will add more details.
