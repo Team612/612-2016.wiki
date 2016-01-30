@@ -1,5 +1,3 @@
-# Drivetrain
-
 ## Methods:
 
 ### SetTankDrive(float leftPower, float rightPower)
