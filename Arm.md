@@ -1,0 +1,1 @@
+This is the one major component of the bot design that has not really been finalized. As such, refrain from making any code in relation to the arm until we know more details.
