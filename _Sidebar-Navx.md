@@ -1,0 +1,1 @@
+Navx subsystem is meant to be a wrapper for the AHRS class in the navx library. Access Navx methods through pointers (ex. navx->GetYaw()). Additional methods will be added to subsystem for enhancement.
