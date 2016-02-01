@@ -1,8 +1,8 @@
 ## Methods:
 
-### SetTankDrive(float leftPower, float rightPower)
+### [ ] SetTankDrive(float leftPower, float rightPower)
 This method is simply a subsystem wrapper for the RobotDrive::TankDrive method. 
-###SetArcadeDrive(float movePower, float rotatePower)
+### [x] SetArcadeDrive(float movePower, float rotatePower)
 This method is simply a subsystem wrapper for the RobotDrive::ArcadeDrive method.
 ###SetManualDrive(float outputPower, float curveSharpness)
 This method is simply a subsystem wrapper for the RobotDrive::Drive method. 
