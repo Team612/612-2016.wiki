@@ -3,5 +3,7 @@
 Use the navigation sidebar on the right.
 
 ## Notation
+
+|--------------------|----------------------------------------------------|
 | :heavy_check_mark: | Marks completed work (or at least as best we know) |
 | :x:                | Marks incompleted work                             |
