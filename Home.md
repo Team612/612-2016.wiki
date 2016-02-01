@@ -1,5 +1,3 @@
-## Programming Documentation
-
 Use the navigation sidebar on the right.
 
 ## Notation
