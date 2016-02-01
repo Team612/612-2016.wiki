@@ -1,6 +1,6 @@
 Use the navigation sidebar on the right.
 
-## Notation
+### Wiki Notation
 | Symbol             | Meaning                                            |
 | ------------------ | -------------------------------------------------- |
 | :heavy_check_mark: | Marks completed work (or at least as best we know) |
