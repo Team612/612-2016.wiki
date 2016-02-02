@@ -4,4 +4,6 @@ Navx subsystem is meant to be a wrapper for the AHRS class in the navx library. 
 
 More information found here: [http://www.pdocs.kauailabs.com/navx-mxp/](http://www.pdocs.kauailabs.com/navx-mxp/)
 
+API available here: [http://www.kauailabs.com/public_files/navx-mxp/apidocs/c++/](http://www.kauailabs.com/public_files/navx-mxp/apidocs/c++/)
+
 WORK IN PROGRESS!
