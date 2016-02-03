@@ -1,5 +1,7 @@
 # Objects:
-LeverServo(channel 1?)
+LeverServo(channel 1?) -  this is the servo that actually powers the shooterlever. Is makes up the core of this subsystem.
+
+BallDetector(Channel 1?) - this is the sensor(probably Infrared) that will detect if there is a ball in the shooter. 
 
 # Methods:
 ### void SetServoPosition(float power)
@@ -50,4 +52,4 @@ Use SetServo(1.0f?) for 0.5 seconds(using a Timer object).
 
 ### AutoServo()
 
-This should eventually be the default command for the ShooterLever Subsystem. It will do two primary things. Keep the lever in the neutral position while there is no ball in the shooter, and then set the lever to the clamp position when a ball is detected in the shooter by the ball detection sensor. When the shooter is fired, this command will be interrupted and SetPush() will be called in order to push the ball into the shooter wheels. After this occurs, the SetPush command will end and the default command (this) will resume. 
+This should eventually be the default command for the ShooterLever Subsystem. It will do two primary things. Keep the lever in the neutral position while there is no ball in the shooter, and then set the lever to the clamp position when a ball is detected in the shooter by the balldetector sensor. When the shooter is fired, this command will be interrupted and SetPush() will be called in order to push the ball into the shooter wheels. After this occurs, the SetPush command will end and the default command (this) will resume. 
