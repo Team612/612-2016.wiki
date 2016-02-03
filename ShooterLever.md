@@ -4,7 +4,7 @@ LeverServo(channel 1?) -  this is the servo that actually powers the shooterleve
 BallDetector(Channel 1?) - this is the sensor(probably Infrared) that will detect if there is a ball in the shooter. 
 
 # Methods:
-### void SetServoPosition(float power)
+### void SetServoPosition(float position)
 
 This sets the servo position on scale from 0 to 1.
 
