@@ -5,3 +5,10 @@ _**These are the rules of this repository that you need to follow if you want to
 **NEVER PUSH TO MASTER.**
 
 **EVER.**
+
+
+
+
+
+
+rule 2: try to make sure your code compiles before you push.
