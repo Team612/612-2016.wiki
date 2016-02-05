@@ -11,4 +11,4 @@ _**These are the rules of this repository that you need to follow if you want to
 
 
 
-rule 2: try to make sure your code compiles before you push.
+**_Rule 2:_** Try to compile the code before you push.
