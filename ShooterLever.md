@@ -30,7 +30,7 @@ use Servo::GetAngle()
 
 # Commands
 
-### ServoNeural()
+### ServoNeutral()
 
 Sets the servo to a neutral position for the ball when it is being intaken in to the shooter.
 
