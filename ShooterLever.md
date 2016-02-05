@@ -3,30 +3,30 @@ LeverServo(channel 1?) -  this is the servo that actually powers the shooterleve
 
 BallDetector(Channel 1?) - this is the sensor(probably Infrared) that will detect if there is a ball in the shooter. 
 
-# Shooter.cpp Subsystem Methods:
-### void SetServoPosition(float position)
+# ShooterLever.cpp Subsystem Methods:
+### :heavy_check_mark: void SetServoPosition(float position)
 
 This sets the servo position on scale from 0 to 1.
 
-Use Servo::Set()
+Use `Servo::Set()`
 
-### void SetServoAngle(float angle)
+### :heavy_check_mark: void SetServoAngle(float angle)
 
 This sets the servo angle in degrees (unknown range)?
 
-use Servo::SetAngle()
+use `Servo::SetAngle()`
 
-### float GetServoPosisiton()
+### :heavy_check_mark: float GetServoPosisiton()
 
 returns servo position from 0 to 1
 
-use Servo::Get()
+use `Servo::Get()`
 
-### float GetServoAngle()
+### :heavy_check_mark: float GetServoAngle()
 
 returns servo angle in degrees?
 
-use Servo::GetAngle()
+use `Servo::GetAngle()`
 
 # Commands
 
