@@ -41,4 +41,4 @@ Xbox controllers, despite using USB, are not standard USB gamepads. They use a c
 Something fun: the xbox controller protocol also allows you to control the 4-LED ring around the guide button, and the Linux driver exposes this through /sys/class/leds/xpad<n>. It is possible to change which LEDs are lit up in Linux.
 
 ### Button Mappings
-Undetermined.
+Undetermined. (As is everything)
