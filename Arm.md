@@ -1,1 +1,17 @@
-This is the one major component of the bot design that has not really been finalized. As such, refrain from making any code in relation to the arm until we know more details.
+### Methods:
+
+moveArm(float x)
+
+this method sets the arm motor to what ever value is put into it, on a scale of -1 to 1.
+
+(lol, thats it)
+
+### Commands:
+
+ArmMove.cpp
+
+sets the arm speed to whatever the y value of the gunner? or driver? controller is.
+
+ArmSet.cpp (float power, float time)
+
+Sets the arm motor to whatever power is put in to the constructor from -1 to 1, for however long the time value is set to in the constructor.
