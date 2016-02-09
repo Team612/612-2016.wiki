@@ -16,6 +16,7 @@ The drawbridge can be lifted up from its bottom, and has a 5 in. gap under it in
 1. Raise arm above top of robot (if possible)
 
 [[https://github.com/Chantilly612Code/612-2016/blob/master/docs/defense-moat.png|alt=Moat]]
+
 The Moat is a 2-1/2 in. high, 4 ft. 2 in. wide, and 1 ft. 8 in. deep u-shaped channel, formed by
 vertical rectangular steel tubes.
 
