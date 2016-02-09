@@ -20,5 +20,5 @@ The Moat is a 2-1/2 in. high, 4 ft. 2 in. wide, and 1 ft. 8 in. deep u-shaped ch
 vertical rectangular steel tubes.
 
 1. Drive into the moat.
-1. At the other edge, rotate arms a full 360 degrees to pull the robot out of the moat. If the arm is flexible, strong, and long enough.
+1. At the other edge, rotate arms a full 360 degrees forward-under-back to pull the robot out of the moat. If the arm is flexible, strong, and long enough.
 
