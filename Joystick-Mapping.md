@@ -41,6 +41,10 @@ Xbox controllers, despite using USB, are not standard USB gamepads. They use a c
 Something fun: the xbox controller protocol also allows you to control the 4-LED ring around the guide button, and the Linux driver exposes this through /sys/class/leds/xpad<n>. It is possible to change which LEDs are lit up in Linux.
 
 ### Button Mappings
-Undetermined. (As is everything)
 
-X: while DriveJoystick is in use, this will flip orientation so the back becomes the new front. (currently unimplemented)
+DriveJoystick will use the Y-axis of both sticks for the driver.
+
+ArmMove can use the Y-axis of the gunner's joystick when activated. If another functionality is more important than this, it can be moved elsewhere.
+
+
+X: This will invert the movement of all drive motors so the back becomes the new front. (currently unimplemented)
