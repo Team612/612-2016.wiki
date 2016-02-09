@@ -16,9 +16,9 @@ The drawbridge can be lifted up from its bottom, and has a 5 in. gap under it in
 1. Raise arm above top of robot (if possible)
 
 [[https://github.com/Chantilly612Code/612-2016/blob/master/docs/defense-moat.png|alt=Moat]]
+The Moat is a 2-1/2 in. high, 4 ft. 2 in. wide, and 1 ft. 8 in. deep u-shaped channel, formed by
+vertical rectangular steel tubes.
 
-1. Do something
-1. Do something else.
-1. Do something else else.
-
+1. Drive into the moat.
+1. At the other edge, rotate arms a full 360 degrees to pull the robot out of the moat. If the arm is flexible, strong, and long enough.
 
