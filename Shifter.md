@@ -18,10 +18,10 @@ This method uses the Get() method to find the position of both of the shifter se
 
 ### Commands:
 
-highGear.cpp
+HighGear.cpp
 
 calls setShifter(1.0f); in the initialize method. Then Ends
 
-lowGear.cpp
+LowGear.cpp
 
 calls setShifter(0.0f); in the initialize method. Then Ends
