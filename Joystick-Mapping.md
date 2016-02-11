@@ -40,9 +40,9 @@ The xbox controller uses 8 axes: 2 for each joystick, 2 for the dpad, and 1 for 
 Xbox controllers, despite using USB, are not standard USB gamepads. They use a custom protocol, and as such require special drivers. Different drivers implement things differently, which caused me confusion earlier (the Linux driver placed guide button between 8 and 9 while the Windows driver ignored it entirely). As such, the guide button (as far as I currently know) is not usable either.
 Something fun: the xbox controller protocol also allows you to control the 4-LED ring around the guide button, and the Linux driver exposes this through /sys/class/leds/xpad<n>. It is possible to change which LEDs are lit up in Linux.
 
-### Button Mappings
+## Button Mappings
 
-DRIVER CONTROLLER (Xbox):
+### DRIVER CONTROLLER (Xbox):
 
 LT: While held, reverse robot.
 
@@ -58,7 +58,7 @@ D-pad up: arm up.
 
 D-pad down: arm down.
 
-GUNNER CONTROLLER (xbox):
+### GUNNER CONTROLLER (xbox):
 
 RT: Shooter wheels pushing out.
 
@@ -72,7 +72,7 @@ Right Stick: Shooter Rotation.
 
 A-Button: fire ball (not written yet).
 
-DEFAULT COMMANDS:
+### DEFAULT COMMANDS:
 
 Drivetrain: DriveJoystick
 
