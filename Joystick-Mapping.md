@@ -42,9 +42,46 @@ Something fun: the xbox controller protocol also allows you to control the 4-LED
 
 ### Button Mappings
 
-DriveJoystick will use the Y-axis of both sticks for the driver.
+DRIVER CONTROLLER (Xbox):
 
-ArmMove can use the Y-axis of the gunner's joystick when activated. If another functionality is more important than this, it can be moved elsewhere.
+LT: While held, reverse robot.
 
+LB: When pressed,low gear.
 
-X: This will invert the movement of all drive motors so the back becomes the new front. (currently unimplemented)
+RB: When pressed, high gear.
+
+Left Stick: Left Tank control.
+
+Right Stick: Right Tank control.
+
+D-pad up: arm up.
+
+D-pad down: arm down.
+
+GUNNER CONTROLLER (xbox):
+
+RT: Shooter wheels pushing out.
+
+LT: Shooter wheels pulling in (Intake).
+
+LB: ServoPush.
+
+RB: ServoClamp.
+
+Right Stick: Shooter Rotation.
+
+A-Button: fire ball (not written yet).
+
+DEFAULT COMMANDS:
+
+Drivetrain: DriveJoystick
+
+Arm: ArmMove
+
+Shifter: none.
+
+ShooterLever: AutoServo
+
+ShooterRotation: ShooterJoystick
+
+ShooterWheels: none.
