@@ -1,4 +1,4 @@
-# First, here is the mapping for the Xbox controller we will be using for the robot:
+``# First, here is the mapping for the Xbox controller we will be using for the robot:
 
 ### Buttons
 01: A (green/bottom)
@@ -35,19 +35,13 @@
 05: Right Joystick Y: -up, +down
 
 06: DPad:
-
+`
   7   0   1
     \ | /
 6 - (-01) - 2
     / | \
   5   4   3
-
-### Notes
-DPad Y is not usable
-The xbox controller uses 8 axes: 2 for each joystick, 2 for the dpad, and 1 for each trigger. The FRC protocol (as of the 2013 season) and WPILib only support 6 axes, so the driver station software combines the two triggers and drops the dpad y axis.
-Xbox controllers, despite using USB, are not standard USB gamepads. They use a custom protocol, and as such require special drivers. Different drivers implement things differently, which caused me confusion earlier (the Linux driver placed guide button between 8 and 9 while the Windows driver ignored it entirely). As such, the guide button (as far as I currently know) is not usable either.
-Something fun: the xbox controller protocol also allows you to control the 4-LED ring around the guide button, and the Linux driver exposes this through /sys/class/leds/xpad<n>. It is possible to change which LEDs are lit up in Linux.
-
+`
 ## Button Mappings
 
 ### DRIVER CONTROLLER (Xbox):
