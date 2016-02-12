@@ -1,4 +1,4 @@
-``# First, here is the mapping for the Xbox controller we will be using for the robot:
+# First, here is the mapping for the Xbox controller we will be using for the robot:
 
 ### Buttons
 01: A (green/bottom)
@@ -35,13 +35,9 @@
 05: Right Joystick Y: -up, +down
 
 06: DPad:
-`
-  7   0   1
-    \ | /
-6 - (-01) - 2
-    / | \
-  5   4   3
-`
+
+![Dpad Diagram](http://postimg.org/image/5n4w239lr/)
+
 ## Button Mappings
 
 ### DRIVER CONTROLLER (Xbox):
