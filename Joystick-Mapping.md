@@ -36,7 +36,7 @@
 
 06: DPad:
 
-![Dpad Diagram](http://postimg.org/image/5n4w239lr/)
+![Dpad Diagram](http://s11.postimg.org/5n4w239lr/dpad.png)
 
 ## Button Mappings
 
