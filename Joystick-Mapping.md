@@ -22,17 +22,25 @@
 10: Right Joystick Click
 
 ### Axes
-01: Left Joystick X: -left, +right
+00: Left Joystick X: -left, +right
 
-02: Left Joystick Y: -up, +down
+01: Left Joystick Y: -up, +down
 
-03: Triggers (L2/R2): -right, +left, 0 at rest, 0 if both pressed
+02: Left Trigger: 0 at rest, +pressed
+
+03: Right Trigger: 0 at rest, +pressed
 
 04: Right Joystick X: -left, +right
 
 05: Right Joystick Y: -up, +down
 
-06: DPad X: -left, +right
+06: DPad:
+
+  7   0   1
+    \ | /
+6 - (-01) - 2
+    / | \
+  5   4   3
 
 ### Notes
 DPad Y is not usable
