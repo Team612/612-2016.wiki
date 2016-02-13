@@ -72,7 +72,7 @@ A-Button: fire ball (not written yet).
 
 ### DEFAULT COMMANDS:
 
-Drivetrain: DriveJoystick
+:heavy_check_mark:  Drivetrain: DriveJoystick
 
 Arm: ArmMove
 
