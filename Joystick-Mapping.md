@@ -74,12 +74,12 @@ A-Button: fire ball (not written yet).
 
 :heavy_check_mark:  Drivetrain: DriveJoystick
 
-Arm: ArmMove
+:heavy_check_mark:  Arm: ArmMove
 
-Shifter: none.
+:heavy_check_mark:  Shifter: none.
 
-ShooterLever: AutoServo
+:heavy_check_mark:  ShooterLever: AutoServo
 
-ShooterRotation: ShooterJoystick
+:heavy_check_mark:  ShooterRotation: ShooterJoystick
 
-ShooterWheels: none.
+:heavy_check_mark:  ShooterWheels: none.
