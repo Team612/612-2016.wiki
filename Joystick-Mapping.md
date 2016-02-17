@@ -34,7 +34,7 @@
 
 05: Right Joystick Y: -up, +down
 
-06: DPad:
+06: DPad (Using GetPOV()):
 
 ![Dpad Diagram](http://s11.postimg.org/5n4w239lr/dpad.png)
 
