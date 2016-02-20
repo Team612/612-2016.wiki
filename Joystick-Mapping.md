@@ -26,7 +26,7 @@
 ## Button Mappings
 
 ### DRIVER CONTROLLER (Xbox):
-| Button      | Action                     | Command:          |
+| Button:     | Action:                    | Command:          |
 | ----------- | -------------------------- | ----------------- |
 | LT          | While held, reverse robot. | InvertControls(); |
 | LB          | When pressed,low gear.     | LowGear();        |
