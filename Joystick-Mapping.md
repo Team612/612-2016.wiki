@@ -38,18 +38,14 @@
 
 
 ### GUNNER CONTROLLER (xbox):
-
-RT: Shooter wheels pushing out.
-
-LT: Shooter wheels pulling in (Intake).
-
-LB: ServoPush.
-
-RB: ServoClamp.
-
-Right Stick: Shooter Rotation.
-
-A-Button: fire ball (not written yet).
+| Button:     | Action:                             |
+| ----------- | ----------------------------------- |
+| RT          | Shooter wheels pushing out.         |
+| LT          | Shooter wheels pulling in (Intake). |
+| LB          | ServoPush.                          |
+| RB          | ServoClamp.                        |
+| Right Stick | Shooter Rotation.                   |
+| A-Button    | fire ball (not written yet).        |
 
 ### DEFAULT COMMANDS:
 
