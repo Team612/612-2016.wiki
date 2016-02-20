@@ -26,26 +26,26 @@
 ## Button Mappings
 
 ### DRIVER CONTROLLER (Xbox):
-| Button      | Action                     |
-| ----------- | -------------------------- |
-| LT          | While held, reverse robot. |
-| LB          | When pressed,low gear.     |
-| RB          | When pressed, high gear.   |
-| Left Stick  | Left Tank control.         |
-| Right Stick | Right Tank control.        |
-| D-pad up    | arm up.                    |
-| D-pad down  | arm down.                  |
+| Button      | Action                     | Command:          |
+| ----------- | -------------------------- | ----------------- |
+| LT          | While held, reverse robot. | InvertControls(); |
+| LB          | When pressed,low gear.     | LowGear();        |
+| RB          | When pressed, high gear.   | HighGear();       |
+| Left Stick  | Left Tank control.         | DriveJoystick();  |
+| Right Stick | Right Tank control.        | DriveJoystick();  |
+| D-pad up    | arm up.                    | ArmMove();        |
+| D-pad down  | arm down.                  | ArmMove();        |
 
 
 ### GUNNER CONTROLLER (xbox):
-| Button:     | Action:                             |
-| ----------- | ----------------------------------- |
-| RT          | Shooter wheels pushing out.         |
-| LT          | Shooter wheels pulling in (Intake). |
-| LB          | ServoPush.                          |
-| RB          | ServoClamp.                        |
-| Right Stick | Shooter Rotation.                   |
-| A-Button    | fire ball (not written yet).        |
+| Button:     | Action:                             | Command:           |
+| ----------- | ----------------------------------- | ------------------ |
+| RT          | Shooter wheels pushing out.         | WheelSet();        |
+| LT          | Shooter wheels pulling in (Intake). | WheelSet();        |
+| LB          | ServoPush.                          | ServoPush();       |
+| RB          | ServoClamp.                         | ServoClamp();      |
+| Right Stick | Shooter Rotation.                   | ShooterJoystick(); |
+| A-Button    | fire ball (not written yet).        | FireShooter();     |
 
 ### DEFAULT COMMANDS:
 
