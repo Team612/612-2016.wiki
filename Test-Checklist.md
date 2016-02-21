@@ -1,5 +1,5 @@
 
-** Listed in order of priority **
+**Listed in order of priority**
 
 1. :x:  Button controls function as expected
 1. :x: Simple Autonomous mode - drive forward
