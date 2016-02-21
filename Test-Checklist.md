@@ -4,9 +4,9 @@
 1. :x:  Button controls function as expected
 1. :x: Simple Autonomous mode - drive forward
 1. :x: Intermediate Autonomous mode - drive forward and turn
-1. :x: Advanced Autonomous mode - AutoBreach
 1. :x: Invert Controls functionality
 1. :x: Magnetic Encoder Test
+1. :x: Advanced Autonomous mode - AutoBreach
 1. :x: On Board Vision Processing
 1. :x: Correct Angle for auto align to high goal
 1. :x: Test Auto Shoot Stuff
