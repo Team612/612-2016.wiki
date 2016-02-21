@@ -1,4 +1,4 @@
-# First, here is the mapping for the Xbox controller we will be using for the robot:
+# Mapping for the Xbox controller
 
 ### Button numbering convention
 - 01: A (green/bottom)
