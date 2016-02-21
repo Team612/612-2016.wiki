@@ -1,6 +1,6 @@
 **Things We Need to Test**
 
-- [ ] Button controls
+- [x] Button controls
 
 :x: Jetson Brown Out Solutions - Still not working
 
