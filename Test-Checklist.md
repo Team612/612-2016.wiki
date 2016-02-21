@@ -1,5 +1,7 @@
 **Things We Need to Test**
 
+1. [ ] Button controls
+
 :x: Jetson Brown Out Solutions - Still not working
 
 :x: Invert Controls functionality
