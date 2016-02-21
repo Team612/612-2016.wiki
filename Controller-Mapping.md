@@ -1,6 +1,4 @@
-# Mapping for the Xbox controller
-
-### Button numbering convention
+### Xbox Button numbering convention
 - 01: A (green/bottom)
 - 02: B (red/right)
 - 03: X (blue/left)
@@ -12,7 +10,7 @@
 - 09: Left Joystick Click
 - 10: Right Joystick Click
 
-### Axes numbering convention
+### Xbox Axes numbering convention
 - 00: Left Joystick X: -left, +right
 - 01: Left Joystick Y: -up, +down
 - 02: Left Trigger: 0 at rest, +pressed
@@ -23,7 +21,7 @@
 
 ![Dpad Diagram](http://s11.postimg.org/5n4w239lr/dpad.png)
 
-## Button Mappings
+## Command Mappings
 
 ### DRIVER CONTROLLER (Xbox):
 | Button:     | Action:                    | Command:          |
