@@ -1,17 +1,14 @@
-**Things We Need to Test**
 
-1. :x:  Button controls
-1. :x: Jetson Brown Out Solutions - Still not working
+** Listed in order of priority **
+
+1. :x:  Button controls function as expected
+1. :x: Simple Autonomous mode - drive forward
+1. :x: Intermediate Autonomous mode - drive forward and turn
+1. :x: Advanced Autonomous mode - AutoBreach
 1. :x: Invert Controls functionality
 1. :x: Magnetic Encoder Test
 1. :x: On Board Vision Processing
-
-:x: Correct Angle for auto align to high goal
-
-:x: Test Auto Shoot Stuff
-
-:x: AutoBreach
-
-:x: Controls in General
-
-:x: Test fix Shooter
+1. :x: Correct Angle for auto align to high goal
+1. :x: Test Auto Shoot Stuff
+1. :x: Test fix Shooter
+1. :x: Jetson Brown Out Solutions
