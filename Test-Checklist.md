@@ -1,14 +1,10 @@
 **Things We Need to Test**
 
-- [x] Button controls
-
-:x: Jetson Brown Out Solutions - Still not working
-
-:x: Invert Controls functionality
-
-:x: Magnetic Encoder Test
-
-:x: On Board Vision Processing
+1. :x:  Button controls
+1. :x: Jetson Brown Out Solutions - Still not working
+1. :x: Invert Controls functionality
+1. :x: Magnetic Encoder Test
+1. :x: On Board Vision Processing
 
 :x: Correct Angle for auto align to high goal
 
