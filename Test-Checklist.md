@@ -1,7 +1,7 @@
 
 **Listed in order of priority**
 
-1. :x:  Button controls function as expected
+1. :heavy_check_mark:  Button controls function as expected
 1. :x: Simple Autonomous mode - drive forward
 1. :x: Intermediate Autonomous mode - drive forward and turn
 1. :x: Invert Controls functionality
