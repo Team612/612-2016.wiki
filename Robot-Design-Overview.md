@@ -7,7 +7,7 @@ To correspond to each of the sides of the drive train, there will be a gearbox f
 ### Shooter
 The shooter mechanism is a flywheel shooter with an interesting twist: It is able to rotate nearly a full 180 degrees. This unique characteristic allows it to intake balls on one side of the robot, and then fire those balls out of either the front or back of the robot. In order to facilitate this, we will be using a CIM or mini CIM to rotate the entire shooter assembly.
 Within the shooter mechanism itself, there are two primary components. The firing wheels and the kicker/clamp mechanism, hereafter referred to as the lever. The firing wheels are just that: firing wheels. They will be used mostly for firing at the low or high goals, but they can be alternately used in reverse to suck balls into the shooter (as an intake). Finally, the lever is an L shaped piece of metal that sits inside the back of the shooter and serves two purposes. Most of the time, it will clamp down on the top of the ball, thereby holding it in place and stopping it from getting jostled out of the robot. Alternately, when the robot is ready to fire out the ball, the lever will "reverse" its orientation so that the other side of the L is pushing the ball out of the shooter instead of holding it in. This will give the ball the needed "kick" so that it gets pushed into the shooter wheels, and out of the shooter into the goal. The flywheels for the shooter will be powered by one mini CIM each, and the lever will be powered by a servo motor. 
-### Arm
+### Arm (Deprecated)
 Lol, not much to say for the arm. It can go up and down. It is powered by a mini CIM. It is used for getting past defenses.
 
 # Control System:
